@@ -7,3 +7,11 @@ Menu Scene:
 -Each button links to its respective scene
 
 All other scenes are purely white backgrounds; next entry will likely be when all scenes except the Drawing Board Scene (linked to Start button) are completed in the same minimally artistic fashion
+
+At this point, the Assets.xcassets folder contains:
+-All sizes of the App Icon (Imaginary Inc Logo with background removed)
+-Imaginary Inc Logo (background removed) (doesn't include 2x & 3x)
+-Launch Screen Background (doesn't include 2x & 3x)
+-Volume-Mute (doesn't include 2x & 3x)
+-Volume-1Bar (doesn't include 2x & 3x)
+Volume-3Bar (doesn't include 2x & 3x)
