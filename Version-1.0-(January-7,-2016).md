@@ -25,3 +25,8 @@ Volume-3Bar (doesn't include 2x & 3x)
 
 BUGS AND OTHER ISSUES:
 
+Scene not going away after transition:
+-http://stackoverflow.com/questions/34644075/scene-transition-fading-but-not-switching-scenes
+-Scene would fade to gray but would not remove UIButtons nor would it remove the fade effect
+-Fixed by adding a white background to the new scene and by adding an overriden delete(sender: AnyObject?) function to the action that transitions the scene
+-Buttons delayed until after the transition to delete themselves; moved the delete(button) called from the willMoveFromView() function to the action to move to the next scene
