@@ -1,4 +1,4 @@
-# MENU SCENE:
+# MENU PAGE:
 
 ## Game View Controller:
 * -Adds Menu Scene and then leaves the rest to it
@@ -11,7 +11,7 @@
 All other scenes are purely white backgrounds; next entry will likely be when all scenes except the Drawing Board Scene (linked to Start button) are completed in the same minimally artistic fashion
 
 
-# ASSETS.XCASSETS:
+## ASSETS.XCASSETS:
 
 At this point, the Assets.xcassets folder contains:
 * -All sizes of the App Icon (Imaginary Inc Logo with background removed)
@@ -23,7 +23,7 @@ At this point, the Assets.xcassets folder contains:
 
 
 
-# BUGS AND OTHER ISSUES:
+## BUGS AND OTHER ISSUES:
 
 Scene not going away after transition:
 * -http://stackoverflow.com/questions/34644075/scene-transition-fading-but-not-switching-scenes
