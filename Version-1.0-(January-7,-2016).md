@@ -22,7 +22,6 @@ All other scenes are purely white backgrounds; next entry will likely be when al
 
 ## ASSETS.XCASSETS:
 
-At this point, the Assets.xcassets folder contains:
 * All sizes of the App Icon (Imaginary Inc Logo with background removed)
 * Imaginary Inc Logo (background removed) (doesn't include 2x & 3x)
 * Launch Screen Background (doesn't include 2x & 3x)
@@ -33,6 +32,7 @@ At this point, the Assets.xcassets folder contains:
 
 
 ## BUGS AND OTHER ISSUES:
+
 ### Scene Not Going Away After Transition:
 * http://stackoverflow.com/questions/34644075/scene-transition-fading-but-not-switching-scenes
 * Scene would fade to gray but would not remove UIButtons nor would it remove the fade effect
