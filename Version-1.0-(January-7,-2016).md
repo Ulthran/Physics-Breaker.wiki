@@ -33,9 +33,8 @@ At this point, the Assets.xcassets folder contains:
 
 
 ## BUGS AND OTHER ISSUES:
-
-Scene not going away after transition:
+### Scene Not Going Away After Transition:
 * http://stackoverflow.com/questions/34644075/scene-transition-fading-but-not-switching-scenes
 * Scene would fade to gray but would not remove UIButtons nor would it remove the fade effect
 * Fixed by adding a white background to the new scene and by adding an overriden delete(sender: AnyObject?) function to the action that transitions the scene
-* Buttons delayed until after the transition to delete themselves; moved the delete(button) called from the willMoveFromView() function to the action to move to the next scene
+* Buttons delayed until after the transition to delete themselves; moved the delete(UIButton) call from the willMoveFromView() function to the action that moves to the next scene
