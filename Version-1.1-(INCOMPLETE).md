@@ -14,16 +14,36 @@
 
 ## Game View Controller:
 
+* Still just creates the Menu Scene and then leaves the rest to it
+
 ## Menu Scene:
+
+* Same as in version 1.0
+* Has buttons Start, IDKs, Settings, Help, Volume
+* Has label with text PHYSICS BREAKER
 
 ## IDKs Scene:
 
+
+
 ## Settings Scene:
+
+
 
 ## Help Scene:
 
+
+
 ## ASSETS.XCASSSETS:
 
+* All sizes of the App Icon (Imaginary Inc Logo with background removed)
+* Imaginary Inc Logo (background removed) (doesn't include 2x & 3x)
+* Launch Screen Background (doesn't include 2x & 3x)
+* Volume-Mute (doesn't include 2x & 3x)
+* Volume-1Bar (doesn't include 2x & 3x)
+* Volume-3Bar (doesn't include 2x & 3x)
+
 ## BUGS AND OTHER ISSUES:
+
 ### Button Not Appearing in New Scene:
 * A button being added to the IDKs Scene is not appearing when run
