@@ -25,4 +25,5 @@
 ## ASSETS.XCASSSETS:
 
 ## BUGS AND OTHER ISSUES:
-
+### Button Not Appearing in New Scene:
+* A button being added to the IDKs Scene is not appearing when run
