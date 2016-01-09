@@ -1,4 +1,4 @@
-# MENU PAGE:
+# MENU PAGE
 
 ## Game View Controller:
 * -Adds Menu Scene and then leaves the rest to it
