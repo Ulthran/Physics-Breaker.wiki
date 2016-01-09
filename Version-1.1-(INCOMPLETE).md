@@ -2,8 +2,9 @@
 
 ###Table of Contents:
 1. [Game View Controller](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#game-view-controller)
+2. [Data Management](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#data-management)
 2. [Menu Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#menu-scene)
-3. [IDKs Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#menu-scene)
+3. [IDKs Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#IDKs-scene)
 4. [Settings Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#settings-scene)
 5. [Settings Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#help-scene)
 6. [Help Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#help-scene)
@@ -15,6 +16,12 @@
 ## Game View Controller:
 
 * Still just creates the Menu Scene and then leaves the rest to it
+
+## Data Management:
+
+* The DataManagement class was added in for this version
+* Stores all user data separately of all other classes with clear get and set methods for every attribute
+* Made to simplify data management as much as possible
 
 ## Menu Scene:
 
