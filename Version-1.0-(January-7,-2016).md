@@ -2,6 +2,10 @@
 
 ### Table of Contents:
 
+[Game View Controller](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.0-(January-7,-2016)#game-view-controller)
+[Menu Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.0-(January-7,-2016)#menu-scene)
+[Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.0-(January-7,-2016)#assetsxcassets)
+[Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.0-(January-7,-2016)#bugs-and-other-issues)
 
 
 
