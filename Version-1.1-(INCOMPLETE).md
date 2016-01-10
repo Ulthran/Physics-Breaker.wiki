@@ -52,5 +52,10 @@
 
 ## BUGS AND OTHER ISSUES:
 
-### Button Not Appearing in New Scene:
-* A button being added to the IDKs Scene is not appearing when run
+### Buttons Not Appearing in New Scene:
+* Both buttons being added to the IDKs Scene are not appearing when run
+
+### SKLabelNode Doesn't Support Line Wrapping:
+* An SKLabelNode with text that is too long (such as that in the IDK description for the IDKs Scene) will not wrap properly
+* I've adopted the inelegant solution of having a bunch of SKLabelNodes stacked on top of each other to give the appearance of one block of text
+* Still searching for a better alternative
