@@ -54,6 +54,8 @@
 
 ### Buttons Not Appearing in New Scene:
 * Both buttons being added to the IDKs Scene are not appearing when run
+* Solved by removing the overriden delete(UIObject) function and just using UIObject.removeFromSuperView()
+* delete(UIObject) had been deleting all UIButtons in scenes that followed Menu Scene
 
 ### SKLabelNode Doesn't Support Line Wrapping:
 * An SKLabelNode with text that is too long (such as that in the IDK description for the IDKs Scene) will not wrap properly
