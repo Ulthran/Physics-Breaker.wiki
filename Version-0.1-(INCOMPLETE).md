@@ -1,15 +1,16 @@
 # MENU AND RELATED SCENES
 
 ###Table of Contents:
-1. [Game View Controller](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#game-view-controller)
-2. [Data Management](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#data-management)
-2. [Menu Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#menu-scene)
-3. [IDKs Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#IDKs-scene)
-4. [Settings Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#settings-scene)
-5. [Settings Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#help-scene)
-6. [Help Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#help-scene)
-7. [Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#help-scene)
-8. [Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-1.1-(INCOMPLETE)#bugs-and-other-issues)
+1. [Game View Controller](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#game-view-controller)
+2. [Data Management](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#data-management)
+2. [Menu Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#menu-scene)
+3. [IDKs Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#IDKs-scene)
+4. [Settings Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#settings-scene)
+5. [Settings Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#help-scene)
+6. [Help Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#help-scene)
+7. [Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#help-scene)
+8. [Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#bugs-and-other-issues)
+9. [Forum](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(INCOMPLETE)#forum)
 
 
 
@@ -25,7 +26,7 @@
 
 ## Menu Scene:
 
-* Same as in version 1.0
+* Same as in version 0.0
 * Has buttons Start, IDKs, Settings, Help, Volume
 * Has label with text PHYSICS BREAKER
 
@@ -61,3 +62,7 @@
 * An SKLabelNode with text that is too long (such as that in the IDK description for the IDKs Scene) will not wrap properly
 * I've adopted the inelegant solution of having a bunch of SKLabelNodes stacked on top of each other to give the appearance of one block of text
 * Still searching for a better alternative
+
+## Forum:
+* http://physics-breaker.freeforums.net
+* Forums for user support were created and linked to from the help page
