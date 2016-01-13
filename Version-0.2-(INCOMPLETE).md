@@ -43,7 +43,12 @@
 
 ## ASSETS.XCASSETS:
 
-
+* All sizes of the App Icon (Imaginary Inc Logo with background removed)
+* Imaginary Inc Logo (background removed) (doesn't include 2x & 3x)
+* Launch Screen Background (doesn't include 2x & 3x)
+* Volume-Mute (doesn't include 2x & 3x)
+* Volume-1Bar (doesn't include 2x & 3x)
+* Volume-3Bar (doesn't include 2x & 3x)
 
 ## BUGS AND OTHER ISSUES:
 
