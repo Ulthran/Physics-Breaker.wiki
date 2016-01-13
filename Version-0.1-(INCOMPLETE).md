@@ -69,7 +69,8 @@
 * Without sender: AnyObject, the stack trace crashed
 
 ### Minor Bug with Volume Control:
-* 
+* UISliders weren't calling their target functions
+* Changing them to call their methods on UIControlEvents.TouchUpInside rather than .ValueChanged solved the issue
 
 ## Forum:
 * http://physics-breaker.freeforums.net
