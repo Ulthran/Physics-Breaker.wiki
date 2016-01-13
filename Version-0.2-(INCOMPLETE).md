@@ -11,3 +11,44 @@
 8. [Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#help-scene)
 9. [Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#bugs-and-other-issues)
 10. [Forum](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#forum)
+
+
+## Game View Controller:
+
+
+
+## Data Management:
+
+
+
+## Drawing Board Scene:
+
+
+
+## Menu Scene:
+
+
+
+## IDKs Scene:
+
+
+
+## Settings Scene:
+
+
+
+## Help Scene:
+
+
+
+## ASSETS.XCASSETS:
+
+
+
+## Bugs and Other Issues:
+
+
+
+## Forum:
+
+
