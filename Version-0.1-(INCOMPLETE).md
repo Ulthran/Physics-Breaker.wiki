@@ -63,6 +63,14 @@
 * I've adopted the inelegant solution of having a bunch of SKLabelNodes stacked on top of each other to give the appearance of one block of text
 * Still searching for a better alternative
 
+### Many Buttons Causing Runtime Error: Unrecognized Selector:
+* A random assortment of UIObjects (Buttons and Sliders) were causing this error when pressed
+* Ended up that I had forgotten to add the parameter @objc funcName(sender: AnyObject)
+* Without sender: AnyObject, the stack trace crashed
+
+### Minor Bug with Volume Control:
+* 
+
 ## Forum:
 * http://physics-breaker.freeforums.net
 * Forums for user support were created and linked to from the help page
