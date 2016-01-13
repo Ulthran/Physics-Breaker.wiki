@@ -8,9 +8,10 @@
 5. [IDKs Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#IDKs-scene)
 6. [Settings Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#settings-scene)
 7. [Help Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#help-scene)
-8. [Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#help-scene)
-9. [Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#bugs-and-other-issues)
-10. [Forum](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#forum)
+8. [Physics Object](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#physics-object)
+9. [Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#help-scene)
+10. [Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#bugs-and-other-issues)
+11. [Forum](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(INCOMPLETE)#forum)
 
 
 ## Game View Controller:
@@ -19,11 +20,11 @@
 
 ## Data Management:
 
-
+*
 
 ## Drawing Board Scene:
 
-
+*
 
 ## Menu Scene:
 
@@ -40,6 +41,11 @@
 ## Help Scene:
 
 * No changes
+
+## Physics Object:
+
+* Subclasses SKSpriteNode
+* Added so as to function as both a sidebar image and an object that can take physical properties on the Drawing Board
 
 ## ASSETS.XCASSETS:
 
