@@ -31,15 +31,21 @@
 
 ## IDKs Scene:
 
-
+* Displays the number of IDKs the user has (stored in Data Management)
+* Explains IDKs and provides a link to the in-app purchases page (non-existent at this point)
+* Has a return to menu button in the top right
 
 ## Settings Scene:
 
-
+* Allows user to toggle music and/or sound volume on sliders
+* Sliders update and are updated by volume values in Data Management
+* Has a return to menu button in the top right
 
 ## Help Scene:
 
-
+* Writes out a basic overview of the idea of the app
+* Provides a link to the forum (entitled Further Help)
+* Has a return to menu button in the top right
 
 ## ASSETS.XCASSSETS:
 
@@ -74,3 +80,5 @@
 ## Forum:
 * http://physics-breaker.freeforums.net
 * Forums for user support were created and linked to from the help page
+* Three categories of discussion are created: Suggestions, Physics Problems, and Bugs
+* There is also a separate moderator chatroom
