@@ -45,7 +45,7 @@
 
 
 
-## Bugs and Other Issues:
+## BUGS AND OTHER ISSUES:
 
 
 
