@@ -15,7 +15,7 @@
 
 ## Game View Controller:
 
-
+* No changes
 
 ## Data Management:
 
@@ -27,19 +27,19 @@
 
 ## Menu Scene:
 
-
+* No changes
 
 ## IDKs Scene:
 
-
+* No changes
 
 ## Settings Scene:
 
-
+* No changes
 
 ## Help Scene:
 
-
+* No changes
 
 ## ASSETS.XCASSETS:
 
@@ -51,4 +51,4 @@
 
 ## Forum:
 
-
+* No changes
