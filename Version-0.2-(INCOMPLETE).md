@@ -55,6 +55,7 @@
 * Volume-Mute (doesn't include 2x & 3x)
 * Volume-1Bar (doesn't include 2x & 3x)
 * Volume-3Bar (doesn't include 2x & 3x)
+* Drawing Board Outline (doesn't include 2x & 3x)
 
 ## BUGS AND OTHER ISSUES:
 
