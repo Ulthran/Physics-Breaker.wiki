@@ -24,7 +24,11 @@
 
 ## Drawing Board Scene:
 
-*
+* Added sidebar and sidebar items
+* Added Drawing Board
+* Added Menu button and Calculate button (calculate doesn't do anything yet)
+* Created Physics Objects (SKSpriteNodes) that must remain in the boundaries of the Drawing Board
+* Physics Objects can be dragged
 
 ## Menu Scene:
 
@@ -44,8 +48,8 @@
 
 ## Physics Object:
 
-* Subclasses SKSpriteNode
-* Added so as to function as both a sidebar image and an object that can take physical properties on the Drawing Board
+* Takes on the image that the calling method determines
+* Originates at the top left of the Drawing Board
 
 ## ASSETS.XCASSETS:
 
@@ -56,10 +60,12 @@
 * Volume-1Bar (doesn't include 2x & 3x)
 * Volume-3Bar (doesn't include 2x & 3x)
 * Drawing Board Outline (doesn't include 2x & 3x)
+* All Physics Objects Images(1x only)
 
 ## BUGS AND OTHER ISSUES:
 
-
+### Confused Targets for Sidebar Buttons:
+* Solved by creating new buttons for each sidebar that could appear
 
 ## Forum:
 
