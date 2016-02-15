@@ -14,6 +14,10 @@
 11. [Forum](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.2-(January 21, 2016)#forum)
 
 
+## Overview:
+In this version the Drawing Board Scene has been added to the app with some functionality. When it is accessed from the Menu Scene, it displays a title, the "drawing board", a calculate button, and a side bar with the object categories displayed. When one of these categories is selected, the side bar changes to display the physics objects in this category. When one of these objects is selected, the object will then appear at the top left of the drawing board. This object can then be moved around and if it is placed outside of the bounds of the drawing board, it will disappear. The Physics Object class has been added to be instantiated whenever a new physics object has to be created on the drawing board.
+
+
 ## Game View Controller:
 
 * No changes
