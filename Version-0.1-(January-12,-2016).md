@@ -12,6 +12,10 @@
 9. [Forum](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.1-(January 12, 2016)#forum)
 
 
+## Overview:
+This version has all the scenes linked to by the Menu Scene fully set up (with the exception of the Drawing Board Scene). The IDKs Scene has text explaining what IDKs are, a title, a label showing the user how many IDKs they have, and a button to where they can buy more IDKs. The buy more button is not currently functional but will eventually link to an in-app purchases page. There is also a button in the top right (as with all scenes in the app) that links back to the Menu Scene). The Settings Scene has a title and two sliders with labels Music Volume and Sound Volume. They both affect the values stored in Data Management that will eventually control the volume of music and sounds. There is then a volume button in the bottom left of the Menu Scene that affects the Music Volume. It can be changed from full, to half, to mute with this button. Finally, there is the Help Scene. This has a block of text displaying a brief overview of what the app is, a title, and a Further Help Button. The Further Help button links to the Physics Breaker forum.
+The one other addition to this version is the Data Management class. This has been added to keep all the permanent user data in one location and only allow it to be accessed and edited through this class' functions. Currently it holds the number of IDKs the user has and the music and sound volumes.
+
 
 ## Game View Controller:
 
