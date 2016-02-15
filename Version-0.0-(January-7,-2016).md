@@ -8,6 +8,9 @@
 4. [Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.0-(January-7,-2016)#bugs-and-other-issues)
 
 
+## Overview:
+This is the first prerelease version of Physics Breaker. It only includes the Menu Scene, which has buttons linked to the other scenes in the app. It has help, settings, volume, and IDK buttons.
+
 
 ## Game View Controller:
 * Adds Menu Scene and then leaves the rest to it
