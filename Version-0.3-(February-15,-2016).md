@@ -12,7 +12,7 @@
 8. [Physics Object](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#physics-object)
 9. [Configuration](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#configuration)
 10. [Frictionless Mass](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#frictionless-mass)
-11. [Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#help-scene)
+11. [Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#frictionless-mass)
 12. [Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#bugs-and-other-issues)
 13. [Forum](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#forum)
 
