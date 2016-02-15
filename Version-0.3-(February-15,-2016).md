@@ -2,19 +2,19 @@
 
 ### Table of Contents:
 
-1. Game View Controller
-2. Data Management
-3. Drawing Board Scene
-4. Menu Scene
-5. IDKs Scene
-6. Settings Scene
-7. Help Scene
-8. Physics Object
-9. Configuration
-10. Frictionless Mass
-11. Assets.xcassets
-12. Bugs and Other Issues
-13. Forum
+1. [Game View Controller](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#game-view-controller)
+2. [Data Management](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#data-management)
+3. [Drawing Board Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#drawing-board-scene)
+4. [Menu Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#menu-scene)
+5. [IDKs Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#idks-scene)
+6. [Settings Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#settings-scene)
+7. [Help Scene](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#help-scene)
+8. [Physics Object](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#physics-object)
+9. [Configuration](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#configuration)
+10. [Frictionless Mass](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#frictionless-mass)
+11. [Assets.xcassets](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#assets.xcassets)
+12. [Bugs and Other Issues](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#bugs-and-other-issues)
+13. [Forum](https://github.com/Ulthran/Physics-Breaker/wiki/Version-0.3-(February 15, 2016)#forum)
 
 
 ## Overview:
@@ -83,7 +83,6 @@ With this update, the physics objects on the drawing board will now configure th
 ## Forum:
 
 * Working on a Directions section to help beginners understand the app
-
 
 
 
