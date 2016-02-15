@@ -74,11 +74,15 @@ With this update, the physics objects on the drawing board will now configure th
 * Fixed by changing the sequence of events from: [set node equal to what configuration returned, remove from parent] to: [remove node from parent, set node equal to what configuration returned, add node to parent, remove node from parent]
 * Note: The node would only be removed from parent in these scenarios if it was out of the drawing board's bounds
 
+### Drawing Board Moves Occasionally:
+* Sometimes when the drawing board is dragged it will move with the touch despite being told numerous times not to do so
+* Eventually, this was fixed by setting the coordinates of the drawing board back to their original positions if it was ever moved
+* http://stackoverflow.com/questions/34959410/touchesmoved-not-functioning-properly
+
 
 ## Forum:
 
 * Working on a Directions section to help beginners understand the app
-
 
 
 
