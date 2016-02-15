@@ -1,1 +1,3 @@
-# Drawing Board Configuration
+# DRAWING BOARD CONFIGURATION
+
+## Table of Contents:
