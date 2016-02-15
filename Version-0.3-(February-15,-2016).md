@@ -11,9 +11,14 @@
 7. Help Scene
 8. Physics Object
 9. Configuration
-10. Assets.xcassets
-11. Bugs and Other Issues
-12. Forum
+10. Frictionless Mass
+11. Assets.xcassets
+12. Bugs and Other Issues
+13. Forum
+
+
+## Overview:
+With this update, the physics objects on the drawing board will now configure themselves if placed properly. For example, if a mass is placed near a surface, the mass will then adjust slightly to be "on" the surface and if the surface is inclined, it will rotate as well. While this is not a big update, it was quite labor intensive so I figure it deserves its own version. The Frictionless Mass class that has been added is a template for all the other object types that will eventually be added as well. It holds all the data attributes for that type of object.
 
 
 ## Game View Controller:
@@ -25,6 +30,54 @@
 * No Changes
 
 
+## Drawing Board Scene:
+
+* No Changes
+
+## Menu Scene:
+
+* No Changes
+
+## IDKs Scene:
+
+* No Changes
+
+## Settings Scene:
+
+* No Changes
+
+## Help Scene:
+
+* No Changes
+
+## Physics Object:
+
+* No Change
+
+## Configuration:
+
+* This class is instantiated whenever a physics object is moved. It takes the old object as a parameter and configures its position and rotation based on anything around it. It then returns the configured object to be put in place of the old one.
+
+## Frictionless Mass:
+
+* This has been added as a template for all the other physics objects. Eventually each type of object will have one of these classes.
+* It holds the data fields for the specific object type. In the case of a Frictionless Mass, it holds the acceleration, mass, velocity, and elasticity of the mass. It also has all the functions necessary to access and/or change these data.
+
+## Assets.xcassets:
+
+* I don't need to keep listing these out (No Changes)
+
+## Bugs and Other Issues:
+
+### SKSpriteNode Not Responding to .RemoveFromParent:
+* When a physics object was placed outside the bounds of the drawing board, it would be deleted. Despite running the physicsNode[i].removeFromParent call, the node was not being removed.
+* Fixed by changing the sequence of events from: [set node equal to what configuration returned, remove from parent] to: [remove node from parent, set node equal to what configuration returned, add node to parent, remove node from parent]
+* Note: The node would only be removed from parent in these scenarios if it was out of the drawing board's bounds
+
+
+## Forum:
+
+* Working on a Directions section to help beginners understand the app
 
 
 
