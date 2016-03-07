@@ -56,7 +56,7 @@ With this update, the physics objects on the drawing board will now configure th
 
 ## Configuration:
 
-* This class is instantiated whenever a physics object is moved. It takes the old object as a parameter and configures its position and rotation based on anything around it. It then returns the configured object to be put in place of the old one.
+* This class is instantiated whenever a physics object is moved. Thus far it just has the structure of the final class but will, in the next version, get the filling
 
 ## Frictionless Mass:
 
