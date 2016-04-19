@@ -20,6 +20,8 @@
 ## Overview:
 Well, as a matter of fact the drawing board configuration requires not just one section to itself but yet another. Hopefully at the conclusion of this version, once all the if statements have been done, the objects will actually adjust themselves.
 
+A lot of minor edits to update with Swift 3.0 and make sure everything is running up to snuff.
+
 
 ## Game View Controller:
 
